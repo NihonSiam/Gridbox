@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Md Nihon Mostari Siam | Flexbox Layout</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f9f9f9;
+        color: #333;
+    }
+
+    /* Navigation Bar */
+    .navbar {
+        display: flex;
+        background-color: #004aad;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem;
+    }
+
+    .navbar .logo {
+        color: white;
+        font-weight: bold;
+        font-size: 1.2rem;
+    }
+
+    .navbar ul {
+        display: flex;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .navbar li {
+        margin-left: 20px;
+    }
+
+    .navbar a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    .navbar a:hover {
+        text-decoration: underline;
+    }
+
+    /* Main Container */
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 2rem;
+        gap: 20px;
+    }
+
+    .text-box {
+        flex: 1 1 300px;
+        min-width: 280px;
+        max-width: 600px;
+        background: white;
+        padding: 1.5rem;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .image-box {
+        flex: 1 1 300px;
+        min-width: 280px;
+        max-width: 400px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        overflow: hidden;
+    }
+
+    .image-box img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 10px;
+    }
+
+    /* Footer */
+    footer {
+        background: #004aad;
+        color: white;
+        text-align: center;
+        padding: 1rem;
+        margin-top: 2rem;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+        .navbar ul {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .navbar li {
+            margin: 10px 0;
+        }
+
+        .container {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+</style>
+</head>
+<body>
+
+    <!-- Navigation Menu -->
+    <nav class="navbar">
+        <div class="logo">Md Nihon Mostari Siam</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section class="container" id="home">
+        <div class="text-box">
+            <h2>Welcome</h2>
+            <p>Hi, I’m <strong>Md Nihon Mostari Siam</strong> from <strong>Bangladesh</strong>. 
+            I’m currently studying <strong>Industrial IT</strong> at <strong>LAB University of Applied Sciences</strong>. 
+            I’m passionate about technology and enjoy creating modern, user-friendly web pages like this one.</p>
+        </div>
+        <div class="image-box">
+            <img src="https://www.w3schools.com/w3images/lights.jpg" alt="Technology">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="container" id="about">
+        <div class="text-box">
+            <h2>About Me</h2>
+            <p>I enjoy learning about automation, programming, and digital systems that make industries more efficient.
+            My goal is to build strong skills in IT and software development to contribute to innovative projects in the future.</p>
+        </div>
+        <div class="image-box">
+            <img src="https://www.w3schools.com/w3images/workbench.jpg" alt="Work">
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="container" id="contact">
+        <div class="text-box">
+            <h2>Contact</h2>
+            <p>Feel free to reach out to me for collaboration or inquiries.</p>
+            <ul>
+                <li>Email: <a href="mailto:nihonsiam.personal@gmail.com">nihonsiam.personal@gmail.com</a></li>
+                <li>GitHub: <a href="https://github.com/NihonSiam" target="_blank">github.com/NihonSiam</a></li>
+                <li>LinkedIn: <a href="https://linkedin.com/in/NihonSiam" target="_blank">linkedin.com/in/NihonSiam</a></li>
+            </ul>
+        </div>
+        <div class="image-box">
+            <img src="https://www.w3schools.com/w3images/nature.jpg" alt="Nature">
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Md Nihon Mostari Siam | LAB University of Applied Sciences</p>
+    </footer>
+
+</body>
+</html>
